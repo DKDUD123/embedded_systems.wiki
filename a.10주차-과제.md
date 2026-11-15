@@ -34,13 +34,7 @@
 
 임베디드 웹 제어 시스템은 센서 데이터 수집부터 네트워크 통신, 브라우저 렌더링까지 유기적인 파이프라인으로 구성됩니다.
 
-```
-[DHT22 센서] ---> (스레드 수집) ---> [Shared State & Lock] ---> [Queue] ---> [워커 스레드] ---> [GPIO LED 제어]
-                                           |
-                                      (Flask 서버)
-                                           | (REST API / JSON)
-                                   [브라우저 대시보드 (JS 폴링)]
-```
+<img width="876" height="412" alt="image" src="https://github.com/user-attachments/assets/147d68f3-f578-4c62-8d01-21ed10fc7713" />
 
 - **센서 (DHT22)**: 주변 환경의 온도와 습도 데이터를 실시간으로 측정합니다.
 - **Raspberry Pi (백엔드)**: 
@@ -75,12 +69,15 @@
 
 ## 🌐 네트워크 기초: IP, 포트, URL 및 상태 확인 명령어
 
+<img width="852" height="465" alt="image" src="https://github.com/user-attachments/assets/b5ed6d80-dec2-4631-8d7b-6ea96c6d311e" />
+
 - **IP 주소**: 네트워크 상에서 장치를 식별하는 주소 (예: `192.168.0.25` - 건물 주소에 비유)
 - **포트 (Port)**: 장치 내부에서 동작하는 특정 서비스나 프로세스를 식별하는 번호 (예: `5000` - 건물 내 방 번호에 비유)
 - **특수 주소**:
   - `localhost` (`127.0.0.1`): 자기 자신을 가리키는 루프백 주소
   - `0.0.0.0`: 모든 네트워크 인터페이스에서 외부 접속 수신을 허용
 - **URL 구성 요소**: `스킴(http://)://호스트·포트(192.168.0.25:5000)/경로·쿼리(/api/readings?limit=20)`
+
 
 ### Raspberry Pi 네트워크 진단 명령어
 | 명령어 | 목적 | 설명 |
@@ -95,6 +92,10 @@
 
 ## ⚡ HTTP 프로토콜 및 REST API 설계 원칙
 
+<img width="872" height="475" alt="image" src="https://github.com/user-attachments/assets/c465aabc-a380-41d2-ba64-a0e3eac1bb79" />
+
+
+
 ### HTTP 요청-응답 기본 흐름
 1. 클라이언트(브라우저, curl 등)가 HTTP 요청(예: `GET /api/status`)을 전송합니다.
 2. Flask 서버가 요청을 수신, URL 라우팅을 거쳐 핸들러 함수를 실행합니다.
@@ -104,6 +105,8 @@
 - **2xx (성공)**: `200 OK`(요청 성공), `202 Accepted`(비동기 요청 접수 완료)
 - **4xx (클라이언트 오류)**: `400 Bad Request`(잘못된 요청 구문/값), `404 Not Found`(존재하지 않는 경로), `409 Conflict`(모드 충돌)
 - **5xx (서버 오류)**: `500 Internal Server Error`(서버 내부 예외), `503 Service Unavailable`(센서 미준비 또는 큐 포화)
+
+<img width="868" height="475" alt="image" src="https://github.com/user-attachments/assets/024a9333-e88f-4d6a-911d-0b69439cebdd" />
 
 ### REST API 설계 3원칙
 1. **명사 중심의 리소스 이름**: `/api/status`, `/api/readings`, `/api/led` 등 명사형 URI 사용
@@ -151,7 +154,7 @@ def api_status():
         snapshot = system_state.copy()
     return jsonify(snapshot), 200
 ```
-```
+
 
 ---
 
@@ -222,6 +225,9 @@ poll();
 ---
 
 ## ⚡ POST 명령의 안전한 검증과 큐(Queue) 처리 아키텍처
+
+<img width="855" height="475" alt="image" src="https://github.com/user-attachments/assets/e46eb37f-3cfe-4054-ba52-a0d8a838b48f" />
+
 
 사용자가 브라우저에서 보낸 제어 명령(예: LED 켜기)은 곧바로 하드웨어에 반영되지 않고, 안전한 단계를 거칩니다.
 
