@@ -176,7 +176,7 @@
 
 # 2
 
-<img width="1672" height="941" alt="손짓동화_ 손끝에서 펼쳐지는 전래동화" src="https://github.com/user-attachments/assets/bbf80031-3bd7-44a2-bb8c-efa2e0def3ca" />
+<img width=100% height=100% alt="손짓동화_ 손끝에서 펼쳐지는 전래동화" src="https://github.com/user-attachments/assets/bbf80031-3bd7-44a2-bb8c-efa2e0def3ca" />
 
 
 ## 손짓동화
