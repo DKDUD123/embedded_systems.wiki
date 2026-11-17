@@ -3,51 +3,18 @@
 <img  width=100% height=100%  alt="강아지 배변 도우미 프로젝트 포스터 (1)" src="https://github.com/user-attachments/assets/404d804e-ef9a-48a6-a1cf-357187e88547" />
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h2>🐶 스마트 배변 훈련 도우미 (Raspberry Pi 4)</h2>
-<blockquote>
-<p>카메라로 강아지의 <strong>똥을 감지</strong>해 보호자 휴대폰으로 바로 알려 주고, 패드 밖 배변은 **"안돼"**로 막고, 패드에 싸면 <strong>"간식줘?"와 간식</strong>으로 보상하는 임베디드 시스템</p>
-</blockquote>
-<h3>📌 목차</h3>
-<ol>
-<li><a href="https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#1-%EB%AC%B8%EC%A0%9C%EC%99%80-%EB%8C%80%EC%83%81-%EC%82%AC%EC%9A%A9%EC%9E%90">문제와 대상 사용자</a></li>
-<li><a href="https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#2-%EC%9E%A5%EB%B9%84%EC%99%80-%EC%9B%B9%EC%84%9C%EB%B2%84%EC%9D%98-%EC%97%AD%ED%95%A0">장비와 웹서버의 역할</a></li>
-<li><a href="https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#3-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80-%EC%A0%9C%EC%96%B4-%ED%9D%90%EB%A6%84">데이터와 제어 흐름</a></li>
-<li><a href="https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#4-%EC%9B%B9-%ED%99%94%EB%A9%B4%EA%B3%BC-%EC%82%AC%EC%9A%A9-%EC%88%9C%EC%84%9C">웹 화면과 사용 순서</a></li>
-<li><a href="https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#5-%EA%B8%B0%EB%B3%B8-%EA%B8%B0%EB%8A%A5%EA%B3%BC-%EC%84%A0%ED%83%9D-%EA%B8%B0%EB%8A%A5">기본 기능과 선택 기능</a></li>
-<li><a href="https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#6-%EC%B6%94%EA%B0%80-%EC%9E%A5%EC%B9%98-%ED%99%95%EB%B3%B4%EC%99%80-6%EC%A3%BC-%EA%B5%AC%ED%98%84-%EA%B0%80%EB%8A%A5%EC%84%B1">추가 장치 확보와 6주 구현 가능성</a></li>
-</ol>
-<hr>
-<h3>1. 문제와 대상 사용자</h3>
-<h4>문제</h4>
-<ul>
-<li>강아지가 똥을 싸도 보호자는 <strong>싼 순간을 알아차리기 어렵고</strong>, 발견이 늦을수록 냄새가 퍼지고 밟아서 집 안으로 번짐. 바닥이 장판이면 오염이 스며들기도 함.</li>
-<li>패드 안이든 밖이든 똥은 모두 <strong>빨리 치워야</strong> 하므로, 특정 위치가 아니라 <strong>모든 똥을 감지</strong>해야 함.</li>
-<li>강아지가 패드에 싸도 <strong>바로 보상</strong>을 받지 못하면 패드 배변을 학습하기 어려움.</li>
-</ul>
-<h4>대상 사용자</h4>
+## 🐶 스마트 배변 훈련 도우미 (Raspberry Pi 4)
 
-대상 | 상황
--- | --
-똥냄새로 피해를 본 보호자 | 집 안 냄새로 불편하거나, 가족·이웃과 갈등이 생김
-패드가 잘 보이지 않는 곳에 있는 보호자 | 패드가 베란다, 화장실 앞, 다른 방 등에 있어 배변 여부를 바로 알 수 없음
-집에 있지만 강아지를 계속 지켜볼 수 없는 보호자 | 다른 일을 하느라 똥을 싼 순간을 놓침
-
-</body></html><!--EndFragment-->
-</body>
-</html> 🐶 스마트 배변 훈련 도우미 (Raspberry Pi 4)
-
-> 카메라로 강아지의 **똥을 감지**해 보호자 휴대폰으로 바로 알려 주고, 패드 밖 배변은 **"안돼"**로 막고, 패드에 싸면 **"간식줘?"와 간식**으로 보상하는 임베디드 시스템
+> 카메라로 강아지의 **똥을 감지**해 보호자 휴대폰으로 바로 알려 주고, 패드 밖 배변은 "안돼"로 막고, 패드에 싸면 **"간식줘?"와 간식**으로 보상하는 임베디드 시스템
 
 ### 📌 목차
 
-1. [[문제와 대상 사용자](https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#1-%EB%AC%B8%EC%A0%9C%EC%99%80-%EB%8C%80%EC%83%81-%EC%82%AC%EC%9A%A9%EC%9E%90)](#1-문제와-대상-사용자)
-2. [[장비와 웹서버의 역할](https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#2-%EC%9E%A5%EB%B9%84%EC%99%80-%EC%9B%B9%EC%84%9C%EB%B2%84%EC%9D%98-%EC%97%AD%ED%95%A0)](#2-장비와-웹서버의-역할)
-3. [[데이터와 제어 흐름](https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#3-%EB%8D%B0%EC%9D%B4%ED%84%B0%EC%99%80-%EC%A0%9C%EC%96%B4-%ED%9D%90%EB%A6%84)](#3-데이터와-제어-흐름)
-4. [[웹 화면과 사용 순서](https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#4-%EC%9B%B9-%ED%99%94%EB%A9%B4%EA%B3%BC-%EC%82%AC%EC%9A%A9-%EC%88%9C%EC%84%9C)](#4-웹-화면과-사용-순서)
-5. [[기본 기능과 선택 기능](https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#5-%EA%B8%B0%EB%B3%B8-%EA%B8%B0%EB%8A%A5%EA%B3%BC-%EC%84%A0%ED%83%9D-%EA%B8%B0%EB%8A%A5)](#5-기본-기능과-선택-기능)
-6. [[추가 장치 확보와 6주 구현 가능성](https://claude.ai/chat/4fc163c7-0f2f-4c40-b468-36ca87a9b362#6-%EC%B6%94%EA%B0%80-%EC%9E%A5%EC%B9%98-%ED%99%95%EB%B3%B4%EC%99%80-6%EC%A3%BC-%EA%B5%AC%ED%98%84-%EA%B0%80%EB%8A%A5%EC%84%B1)](#6-추가-장치-확보와-6주-구현-가능성)
+1. 문제와 대상 사용자
+2. 장비와 웹서버의 역할
+3. 데이터와 제어 흐름
+4. 웹 화면과 사용 순서
+5. 기본 기능과 선택 기능
+6. 추가 장치 확보와 6주 구현 가능성
 
 ---
 
