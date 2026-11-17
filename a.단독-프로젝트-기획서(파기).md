@@ -1,3 +1,6 @@
+# <내용이 진부해서 프로젝트 파기>
+
+
 <img width=100% height=100% alt="DeskCareBot 스마트 건강 관리 인포그래픽" src="https://github.com/user-attachments/assets/3a2e70c8-25a3-4c3b-afe1-e48f8cbdf18e" />
 
 
