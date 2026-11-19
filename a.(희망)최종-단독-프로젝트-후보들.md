@@ -178,6 +178,7 @@
 
 <img width=100% height=100% alt="휠체어 안전관리 시스템 인포그래픽" src="https://github.com/user-attachments/assets/5d7e27ef-6f00-43cf-8332-c93058154e74" />
 <img width=100% height=100% alt="Gemini_Generated_Image_4gshln4gshln4gsh" src="https://github.com/user-attachments/assets/e4cbe412-f889-4f93-960a-23b544d950ed" />
+
 ### <기계는 넘어져 파손 되는걸 최소화하기 위해 손잡이 밑에 부분에 부착할것입니다>
 
 
