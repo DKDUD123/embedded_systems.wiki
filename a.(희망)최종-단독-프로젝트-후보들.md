@@ -181,7 +181,7 @@
 <img width=100% height=100% alt="Gemini_Generated_Image_4gshln4gshln4gsh" src="https://github.com/user-attachments/assets/e4cbe412-f889-4f93-960a-23b544d950ed" />
 
 ### <기계는 넘어져 파손 되는걸 최소화하기 위해 손잡이 밑에 부분에 부착할것입니다>
-카메라를 정면을 보면서 찍을수있고 안쪽에 스위치를 달거이며,후에 스위치를 보호할 뚜껑을 설치할것입니다
+카메라를 정면을 보면서 찍을수있고 안쪽에 스위치를 달것이며,후에 스위치를 보호할 뚜껑을 설치할것입니다
 
 # 휠체어 기울기 감지 기획서
 
