@@ -462,4 +462,4 @@ AI 모델을 NCNN 형식으로 변환하여 라즈베리파이에서 정상적�
 
 https://github.com/user-attachments/assets/e9bbccb8-a7e4-402b-9b8a-d00f5bebd6be
 
-<img width="1763" height="6459" alt="스크린샷_13-12-2026_33312_127 0 0 1" src="https://github.com/user-attachments/assets/43d4da6b-fdf6-4295-9ed5-d9c4874237cf" />
+<img width=100% height=100% alt="스크린샷_13-12-2026_33312_127 0 0 1" src="https://github.com/user-attachments/assets/43d4da6b-fdf6-4295-9ed5-d9c4874237cf" />
