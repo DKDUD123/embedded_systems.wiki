@@ -401,7 +401,7 @@ flowchart TD
 
 **📷 사진 첨부 — 웹사이트 8번 AI 학습 관리 화면**
 
-<img width=80% height=80% alt="스크린샷 2026-12-14 012004" src="https://github.com/user-attachments/assets/e80386ec-1af9-43e2-8d23-0fe84e3ee4ba" />
+<img width=100% height=100% alt="스크린샷 2026-12-14 012004" src="https://github.com/user-attachments/assets/e80386ec-1af9-43e2-8d23-0fe84e3ee4ba" />
 
 
 ---
