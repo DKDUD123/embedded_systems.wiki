@@ -134,7 +134,7 @@ dataset/
 
 **📷 사진 첨부 — 웹사이트 2번 라벨 선택 및 3번 사진 업로드 화면**
 
-<img width=70% height=70% alt="스크린샷 2026-12-14 011832" src="https://github.com/user-attachments/assets/90a6ad69-3853-47d7-a899-88c30bf31f81" />
+<img width=80% height=80% alt="스크린샷 2026-12-14 011832" src="https://github.com/user-attachments/assets/90a6ad69-3853-47d7-a899-88c30bf31f81" />
 
 **📷 사진 첨부 — 웹사이트 7번 저장된 학습 사진 화면**
 
@@ -282,7 +282,7 @@ flowchart LR
 **📷 사진 첨부 — 웹사이트 4번 강아지 이름 설정 화면**
 **📷 사진 첨부 — 웹사이트 5번 배변 감지 알림 기록 화면**
 
-<img width=70% height=70% alt="스크린샷 2026-12-14 011635" src="https://github.com/user-attachments/assets/18816eac-deb1-48a9-ac12-5983d346e7d3" />
+<img width=80% height=80% alt="스크린샷 2026-12-14 011635" src="https://github.com/user-attachments/assets/18816eac-deb1-48a9-ac12-5983d346e7d3" />
 
 
 
@@ -316,7 +316,7 @@ flowchart LR
 
 **📷 사진 첨부 — 카메라 아래 최근 집계 기록 화면**
 
-<img width=70% height=70% alt="KakaoTalk_20261220_011450315" src="https://github.com/user-attachments/assets/575130ea-a173-4da2-a759-b36365f0db17" />
+<img width=80% height=80% alt="KakaoTalk_20261220_011450315" src="https://github.com/user-attachments/assets/575130ea-a173-4da2-a759-b36365f0db17" />
 
 
 
