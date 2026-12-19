@@ -381,7 +381,7 @@ flowchart LR
 | 새로운 모델 적용 | 웹서버 재시작 없이 모델 교체 |
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[새로운 사진 추가] --> B[전체 사진 ZIP 다운로드]
     B --> C[Colab 재학습]
     C --> D[NCNN 변환]
@@ -448,7 +448,7 @@ flowchart LR
 | 최종 결과 | 라즈베리파이 AI 추론 성공 |
 
 ```mermaid
-flowchart LR
+flowchart RL
     A[best.pt 모델] --> B[PyTorch 실행]
     B --> C[Illegal instruction 오류]
     C --> D[실행 설정 변경]
